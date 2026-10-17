@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #15243b; }
+.host-page { min-height: 100vh; display: grid; place-items: center; padding: 28px 18px; background: radial-gradient(circle at 12% 10%, #e5efff 0, transparent 34%), linear-gradient(135deg, #f7faff, #edf3fb); }
+.host-login-card { width: min(100%, 460px); background: #fff; border: 1px solid #e0e8f3; border-radius: 24px; padding: 38px; box-shadow: 0 22px 70px rgba(30, 64, 115, .12); }
+.host-brand-mark { width: 58px; height: 58px; border-radius: 17px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, #2563eb, #1744a0); box-shadow: 0 8px 20px rgba(37, 99, 235, .22); }
+.host-brand-mark.small { width: 43px; height: 43px; border-radius: 13px; flex: 0 0 auto; }
+.host-eyebrow { color: #3569c8; letter-spacing: .14em; font-size: 11px; font-weight: 800; margin: 26px 0 8px; }
+.host-login-card h1, .host-heading-row h1 { font-size: clamp(27px, 4vw, 34px); line-height: 1.15; letter-spacing: -.04em; margin: 0; color: #12213a; }
+.host-subtitle { color: #66758c; font-size: 14px; line-height: 1.7; margin: 12px 0 26px; }
+.host-login-card form { display: grid; gap: 11px; }
+.host-login-card label { color: #293a54; font-size: 13px; font-weight: 700; }
+.host-input-wrap { height: 49px; display: flex; align-items: center; gap: 10px; padding: 0 13px; border: 1px solid #d6e0ed; border-radius: 12px; color: #7c8ba1; background: #fbfdff; }
+.host-input-wrap:focus-within { border-color: #4c80e8; box-shadow: 0 0 0 3px rgba(59, 130, 246, .12); }
+.host-input-wrap input { width: 100%; border: 0; outline: 0; background: transparent; color: #182b48; font: inherit; font-size: 13px; min-width: 0; }
+.host-primary-button { height: 49px; border: 0; border-radius: 12px; margin-top: 7px; background: #2459c4; color: white; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; transition: .2s; }
+.host-primary-button:hover { background: #1747a8; transform: translateY(-1px); }
+.host-primary-button:disabled, .host-secondary-button:disabled, .host-decision-actions button:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+.host-security-note { display: flex; align-items: flex-start; gap: 9px; padding: 13px; border-radius: 12px; background: #f3f7fd; color: #63748d; font-size: 11px; line-height: 1.6; margin-top: 20px; }
+.host-security-note svg { flex: 0 0 auto; color: #3569c8; margin-top: 1px; }
+.host-footer { color: #8a98ab; text-align: center; font-size: 11px; margin: 25px 0 0; }
+.host-alert { border-radius: 11px; padding: 12px 14px; font-size: 13px; line-height: 1.5; margin-top: 16px; overflow-wrap: anywhere; }
+.host-alert-error { color: #a32a36; border: 1px solid #f4c5c9; background: #fff3f4; }
+.host-alert-success { color: #176c46; border: 1px solid #b9e8d0; background: #effcf5; }
+.host-dashboard { min-height: 100vh; background: #f5f8fc; }
+.host-topbar { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 14px clamp(18px, 5vw, 72px); background: #fff; border-bottom: 1px solid #e5ebf3; }
+.host-topbar-brand { display: flex; align-items: center; gap: 12px; }
+.host-topbar-brand strong, .host-topbar-brand span { display: block; }
+.host-topbar-brand strong { color: #182a45; font-size: 15px; }
+.host-topbar-brand span { color: #8390a4; font-size: 11px; margin-top: 4px; }
+.host-topbar-actions { display: flex; align-items: center; gap: 9px; }
+.host-secondary-button, .host-logout-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 1px solid #dce5f0; border-radius: 10px; padding: 10px 13px; background: white; color: #30435f; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.host-logout-button { color: #a43a43; }
+.host-dashboard-content { width: min(1220px, calc(100% - 36px)); margin: 0 auto; padding: 34px 0 48px; }
+.host-heading-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 26px; }
+.host-heading-row .host-eyebrow { margin-top: 0; }
+.host-heading-row .host-subtitle { margin-bottom: 0; }
+.host-access-pill { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; border: 1px solid #bce8d0; background: #effcf5; color: #21744c; border-radius: 999px; padding: 9px 12px; font-size: 11px; font-weight: 700; }
+.host-access-pill span, .host-status span { width: 7px; height: 7px; border-radius: 50%; background: #20a56a; }
+.host-stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.host-stat-card { background: white; border: 1px solid #e3eaf3; border-radius: 16px; padding: 21px 23px; box-shadow: 0 4px 14px rgba(25, 52, 89, .025); }
+.host-stat-card span, .host-stat-card small { display: block; color: #738199; font-size: 12px; }
+.host-stat-card strong { display: block; color: #1d3e79; font-size: 30px; margin: 8px 0 5px; letter-spacing: -.04em; }
+.host-stat-card small { font-size: 11px; }
+.host-panel { background: white; border: 1px solid #e3eaf3; border-radius: 17px; margin-bottom: 20px; box-shadow: 0 4px 14px rgba(25, 52, 89, .025); overflow: hidden; }
+.host-panel-heading { display: flex; align-items: center; gap: 12px; padding: 22px 24px; border-bottom: 1px solid #edf1f6; }
+.host-panel-icon { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 auto; border-radius: 12px; color: #285fc4; background: #eef4ff; }
+.host-panel-heading h2 { color: #1b2d47; font-size: 15px; margin: 0; }
+.host-panel-heading p { color: #8290a4; font-size: 11px; margin: 5px 0 0; }
+.host-table-wrap { overflow-x: auto; }
+.host-table { border-collapse: collapse; width: 100%; min-width: 780px; text-align: left; }
+.host-table th { background: #fbfcfe; color: #8591a3; text-transform: uppercase; letter-spacing: .07em; font-size: 10px; padding: 14px 18px; font-weight: 800; }
+.host-table td { padding: 17px 18px; border-top: 1px solid #edf1f6; color: #52627a; font-size: 12px; }
+.host-table td strong, .host-table td small { display: block; }
+.host-table td strong { color: #263954; font-size: 12px; }
+.host-table td small { color: #98a3b3; font-size: 10px; margin-top: 5px; }
+.host-role-chip { display: inline-block; border-radius: 7px; padding: 5px 8px; background: #eff4ff; color: #315eb1; font-size: 10px; font-weight: 800; }
+.host-status { display: inline-flex; align-items: center; gap: 6px; color: #9b6b12; font-size: 11px; font-weight: 700; }
+.host-status span { background: #e7a82e; }
+.host-decision-actions { display: flex; gap: 6px; }
+.host-decision-actions button { display: inline-flex; align-items: center; gap: 5px; padding: 8px 9px; border-radius: 8px; font: inherit; font-size: 10px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+.host-approve-button { border: 1px solid #bde7d0; background: #effbf4; color: #20744a; }
+.host-reject-button { border: 1px solid #f0c9cd; background: #fff5f5; color: #a03b43; }
+.host-empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 42px 18px; color: #8b9ab0; text-align: center; }
+.host-empty-state svg { color: #3aaf79; }
+.host-empty-state strong { color: #3b4d66; font-size: 13px; }
+.host-empty-state span { font-size: 11px; }
+.host-empty-state.compact { padding: 28px 18px; }
+.host-empty-state.compact svg { color: #6e8dc2; }
+.host-audit-list { padding: 0 24px; }
+.host-audit-row { display: flex; align-items: center; gap: 13px; padding: 16px 0; border-bottom: 1px solid #edf1f6; }
+.host-audit-row:last-child { border-bottom: 0; }
+.host-audit-dot { width: 9px; height: 9px; border-radius: 50%; background: #4c7fe0; box-shadow: 0 0 0 4px #eef4ff; flex: 0 0 auto; }
+.host-audit-main { display: grid; gap: 5px; flex: 1; min-width: 0; }
+.host-audit-main strong { color: #344761; font-size: 12px; }
+.host-audit-main span { color: #8290a4; font-size: 11px; overflow-wrap: anywhere; }
+.host-audit-meta { display: grid; gap: 5px; text-align: right; }
+.host-audit-meta span { color: #5d6d83; font-size: 11px; }
+.host-audit-meta small { color: #99a4b4; font-size: 10px; }
+.host-bottom-note { color: #8592a5; font-size: 11px; line-height: 1.7; text-align: center; max-width: 820px; margin: 28px auto 0; }
+@media (max-width: 680px) {
+  .host-login-card { padding: 27px 22px; }
+  .host-topbar { align-items: flex-start; flex-direction: column; }
+  .host-topbar-actions { width: 100%; }
+  .host-topbar-actions button { flex: 1; }
+  .host-heading-row { align-items: flex-start; flex-direction: column; }
+  .host-stats-grid { grid-template-columns: 1fr; }
+  .host-panel-heading { padding: 18px; }
+  .host-audit-list { padding: 0 17px; }
+  .host-audit-row { align-items: flex-start; flex-wrap: wrap; }
+  .host-audit-meta { width: 100%; text-align: left; padding-left: 22px; }
+}
